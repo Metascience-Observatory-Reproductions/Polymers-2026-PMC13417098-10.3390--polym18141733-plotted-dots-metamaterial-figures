@@ -1,0 +1,18 @@
+86 series tested (polylines with >= 12 segments on all pages; dot groups on pages 15-17), 400 seeds x 6 streams
+282 correlation(s) above the threshold (0.9 for >= 40 points, 0.99 for fewer)
+  r = 0.9985 seed 236 uniform start 2422: page 16 dots ((0.6, 0.63, 0.65), 2.56) x (raw), 7 points
+  r = 0.9984 seed 180 uniform even start 1483: page 16 dots ((0.6, 0.63, 0.65), 2.56) y (raw), 7 points
+  r = 0.9983 seed 390 uniform odd start 575: page 16 dots ((0.6, 0.63, 0.65), 2.56) y (raw), 7 points
+  r = 0.9977 seed 70 normal start 2001: page 16 dots ((0.6, 0.63, 0.65), 2.56) x (raw), 7 points
+  r = 0.9976 seed 275 uniform odd start 327: page 16 dots ((0.6, 0.63, 0.65), 2.56) y (raw), 7 points
+  r = 0.9974 seed 223 uniform even start 492: page 16 dots ((0.6, 0.63, 0.65), 2.56) y (raw), 7 points
+  r = 0.9973 seed 235 uniform odd start 1045: page 16 dots ((0.6, 0.63, 0.65), 2.56) y (raw), 7 points
+  r = 0.9973 seed 396 uniform even start 924: page 16 dots ((0.6, 0.63, 0.65), 2.56) y (raw), 7 points
+  r = 0.9972 seed 112 uniform odd start 617: page 16 dots ((0.6, 0.63, 0.65), 2.56) y (raw), 7 points
+  r = 0.9970 seed 208 uniform start 872: page 16 dots ((0.6, 0.63, 0.65), 2.56) y (raw), 7 points
+  r = 0.9970 seed 132 uniform even start 1055: page 16 dots ((0.6, 0.63, 0.65), 2.56) x (raw), 7 points
+  r = 0.9969 seed 369 uniform even start 1443: page 16 dots ((0.6, 0.63, 0.65), 2.56) y (raw), 7 points
+  r = 0.9969 seed 127 normal even start 1233: page 16 dots ((0.6, 0.63, 0.65), 2.56) y (raw), 7 points
+  r = 0.9968 seed 63 uniform start 1674: page 16 dots ((0.6, 0.63, 0.65), 2.56) y (raw), 7 points
+  r = 0.9967 seed 196 normal even start 641: page 16 dots ((0.6, 0.63, 0.65), 2.56) y (raw), 7 points
+hits among series with at least 40 points: 0
